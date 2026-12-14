@@ -31,7 +31,7 @@ This repository holds the code and data behind the report. The satellite work ru
 
 ```python
 !git clone https://github.com/nrannisak/2026_Remote_Sensing.git
-%cd YOUR-REPO
+%cd 2026_Remote_Sensing
 ```
 
 Run the cells from top to bottom. Each chapter checks that its input file exists and tells you which Earth Engine script makes a missing one. Random numbers use a fixed seed (42), so the bootstrap and permutation results repeat exactly.
@@ -39,17 +39,6 @@ Run the cells from top to bottom. Each chapter checks that its input file exists
 **2. Earth Engine (JavaScript).** Open the scripts in the [Earth Engine Code Editor](https://code.earthengine.google.com/) or use the shared link: ADD EARTH ENGINE LINK HERE. Paste a script, press Run, and use the Tasks tab to export the CSV files.
 
 ## Which script gives which file
-
-| Earth Engine script (`gee/`) | What it does | Output |
-|---|---|---|
-| `borneo_overview_v1_h25.js` | Hansen loss for all of Borneo by region, year and forest type | `borneo_v2_annual_loss_by_region.csv`, `borneo_v2_forest2000_by_region.csv` |
-| `borneo_definition_test_v1.js` | Forest definition test (30% and 75% canopy, primary forest, gain) | `borneo_v3_definition_test_by_region.csv` |
-| `tanjung_puting_plantation_v1_1_h25.js` | Study box: plantation zone and park, yearly loss | `tp_v12_*.csv` |
-| `tanjung_puting_ndvi_nbr_maps_and_validation.js` | NDVI and NBR change maps, and their comparison with Hansen loss | PNG links and text in the Console |
-| `tanjung_puting_classify_v2.js` | Landsat composites and Random Forest (3 classes), validation | Console |
-| `tanjung_puting_cloudclass_v2.js` | Random Forest with a fourth class, cloud (one scene per year) | Console |
-| `tanjung_puting_kmeans_v2.js` | k-means for K = 4, 6, 8, checked on the 65 points | Console |
-
 ## Data
 
 All data are open.
