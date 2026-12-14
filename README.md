@@ -36,8 +36,6 @@ This repository holds the code and data behind the report. The satellite work ru
 
 Run the cells from top to bottom. Each chapter checks that its input file exists and tells you which Earth Engine script makes a missing one. Random numbers use a fixed seed (42), so the bootstrap and permutation results repeat exactly.
 
-**2. Earth Engine (JavaScript).** Open the scripts in the [Earth Engine Code Editor](https://code.earthengine.google.com/) or use the shared link: ADD EARTH ENGINE LINK HERE. Paste a script, press Run, and use the Tasks tab to export the CSV files.
-
 ## Which script gives which file
 ## Data
 
